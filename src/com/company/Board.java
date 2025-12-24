@@ -19,7 +19,7 @@ public class Board {
     }
 
     public void play() {
-        System.out.println("飞行棋游戏开始！🎮🎮\n");
+        System.out.println("飞行棋游戏开始！");
 
         while (!gameOver) {
             Player currentPlayer = players.get(currentPlayerIndex);
